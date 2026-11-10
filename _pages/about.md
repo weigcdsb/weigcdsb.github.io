@@ -23,6 +23,8 @@ Hey, this is Ganchao Wei (魏赣超 in Chinese), a stats / ML player (or AI, if 
 
 I used to play more with Bayesian and state-space models, and recently I've also been into deep generative models (diffusion- / flow-based), causal representation learning, and other ML ideas for scientific problems.
 
+I also help a bit to keep ML/AI conferences from crashing down (hopefully) by serving as an AC for ICLR, ICML, etc.
+
 ## Some recent ideas on flow stuff
 
 ### For count data
