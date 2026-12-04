@@ -19,7 +19,7 @@ social: true # includes social icons at the bottom of the page
 ---
 
 Hey, this is Ganchao Wei (魏赣超 in Chinese), a stats / ML player (or AI, if you want) in
-[New York, NY](https://www.simonsfoundation.org/flatiron/) and a science lover (currently inspired by structural biology, neuroscience, astrophysics, etc.).
+[New York, NY](https://www.simonsfoundation.org/flatiron/) and a science lover (currently inspired by structural biology, genetics, neuroscience, astrophysics, etc.).
 
 I used to play more with Bayesian and state-space models, and recently I've also been into deep generative models (diffusion- / flow-based), causal representation learning, and other ML ideas for scientific problems.
 
