@@ -33,8 +33,8 @@ I also help a bit to keep ML/AI conferences from crashing down (hopefully) by se
   Ganchao Wei and John Pearson. [_Flow Matching for Count Data_](https://arxiv.org/abs/2605.07746). _NeurIPS_, 2026.
 
 - **Finite-time stochastic transitions for one- / few-step count generation.**  
-  Ganchao Wei. [_Stochastic Flow Map for Count Data_](https://arxiv.org/abs/2609.23290). _arXiv preprint arXiv:2609.23290_, 2026. [in submission]  
-  (A preliminary version has been accepted to the [BeNTo Workshop at NeurIPS 2026](https://bento-neurips.github.io/) as oral)
+  Ganchao Wei. [_Stochastic Flow Map for Count Data_](https://arxiv.org/abs/2609.23290). _arXiv preprint arXiv:2609.23290_, 2026. [in submission]
+  (A preliminary version was accepted at NeurIPS 2026 workshops: [BeNTo](https://bento-neurips.github.io/) (**oral**, presented as a poster), [PriGM](https://neurips.cc/virtual/2026/loc/paris/176899) (**spotlight**), and [STODY](https://neurips.cc/virtual/2026/loc/sydney/170324) (poster).)
 
 ### For time series
 
